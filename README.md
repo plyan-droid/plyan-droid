@@ -1,7 +1,7 @@
 ## Lyn Ngan
 
-Developer relations and community programs. I design the programs, then I build
-the tools that run them.
+Product marketing for AI and developer platforms. I design the community
+programs, then I build the tools that run them.
 
 I spent 2024 designing and running the Morpheus Labs Developer Ambassador
 Program. Before writing a line of it I benchmarked Google Developer Experts,
