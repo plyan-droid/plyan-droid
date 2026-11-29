@@ -23,6 +23,8 @@ funding, which is the part I trust most.
 
 | Repo | What it is |
 |---|---|
+| [community-ambassador-program](https://github.com/plyan-droid/community-ambassador-program) | The developer ambassador program I built from scratch: the benchmark it came from, the tier architecture, the seven revisions after launch, and a Claude skill that audits any program the same way. |
+| [soq-redesign-case-study](https://github.com/plyan-droid/soq-redesign-case-study) | Homepage redesign for a Singapore training provider. Before and after, and the four decisions about what earns a slot above the fold. |
 | [gtinfrastructure-odyssey](https://github.com/plyan-droid/gtinfrastructure-odyssey) | A scroll-driven microsite explaining StackOps in the Singapore Government Tech Stack. 26 cinematic scenes, built for a conference booth with an unattended presentation mode. |
 | [quicksales-landing](https://github.com/plyan-droid/quicksales-landing) | Marketing site for Quicksales.ai — self-learning AI for sales and customer service. Landing, customer stories and a partner funnel that pre-qualifies applicants. |
 | [faest](https://github.com/plyan-droid/faest) | Marketing site for Faest. Leads with one worked incident end to end, with a single human decision in the chain, instead of a feature grid. |
