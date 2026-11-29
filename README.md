@@ -19,6 +19,21 @@ whole thing.
 The program was cut for budget. The tier and reward mechanics outlived the
 funding, which is the part I trust most.
 
+### The rest of the job
+
+The program was one piece. The day job is positioning, launches, and the content
+and community work that carries them — owning the message for an AI developer
+platform and its agent products across five Southeast Asian markets, then
+running the launches end to end.
+
+The AI Agents launch went out on a three-week runway to a room of 200-plus
+enterprise attendees. A year of consistent publishing took engagement on X to
+about three times the tech benchmark, and YouTube views up 135% year on year.
+
+I read funnel data weekly rather than at campaign end, which is where the two
+program revisions above came from. The entry tier widened because the numbers
+said the gate was costing me exactly the developers I wanted.
+
 ### What's here
 
 | Repo | What it is |
