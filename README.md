@@ -1,4 +1,4 @@
-## lyn.ngan
+## Lyn Ngan
 
 Developer relations and community programs. I design the programs, then I build
 the tools that run them.
