@@ -13,3 +13,12 @@ I led positioning and content for an AI developer platform and its agent product
 ## Things I’ve built
 
 I’ve prototyped a VIP booking flow, a dashboard for a WhatsApp AI agent, and an image generation tool. I build prototypes so clients can try the flow early and tell us what needs to change.
+
+## Where to find the work
+
+- [community-ambassador-program](https://github.com/plyan-droid/community-ambassador-program). The developer ambassador program I designed from scratch at Morpheus Labs. It has the benchmark I built it from, the three tiers and how promotion worked, and the seven things I changed once it was running.
+- [meeting-notes-to-notion](https://github.com/plyan-droid/meeting-notes-to-notion). A Mac recorder, a Notion importer and a Claude skill that writes the summary. I built it because I was writing up the same meetings every week.
+- [soq-redesign-case-study](https://github.com/plyan-droid/soq-redesign-case-study). A homepage redesign for a Singapore training provider, before and after, with the four decisions about what earns a slot above the fold.
+- [gtinfrastructure-odyssey](https://github.com/plyan-droid/gtinfrastructure-odyssey). The StackOps showcase microsite. 26 scenes, with an unattended mode so it keeps running when nobody is at the booth.
+- [quicksales-landing](https://github.com/plyan-droid/quicksales-landing). Marketing site for Quicksales.ai, including a partner funnel that pre-qualifies applicants.
+- [faest](https://github.com/plyan-droid/faest). Marketing site for Faest. It leads with one worked incident end to end instead of a feature grid.
