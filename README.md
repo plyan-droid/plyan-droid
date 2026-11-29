@@ -24,6 +24,7 @@ funding, which is the part I trust most.
 | Repo | What it is |
 |---|---|
 | [community-ambassador-program](https://github.com/plyan-droid/community-ambassador-program) | The developer ambassador program I built from scratch: the benchmark it came from, the tier architecture, the seven revisions after launch, and a Claude skill that audits any program the same way. |
+| [meeting-notes-to-notion](https://github.com/plyan-droid/meeting-notes-to-notion) | A Mac meeting recorder, a dependency-free Notion importer, and a Claude skill that writes the summary. Three parts, documented so a non-engineer can install it. |
 | [soq-redesign-case-study](https://github.com/plyan-droid/soq-redesign-case-study) | Homepage redesign for a Singapore training provider. Before and after, and the four decisions about what earns a slot above the fold. |
 | [gtinfrastructure-odyssey](https://github.com/plyan-droid/gtinfrastructure-odyssey) | A scroll-driven microsite explaining StackOps in the Singapore Government Tech Stack. 26 cinematic scenes, built for a conference booth with an unattended presentation mode. |
 | [quicksales-landing](https://github.com/plyan-droid/quicksales-landing) | Marketing site for Quicksales.ai — self-learning AI for sales and customer service. Landing, customer stories and a partner funnel that pre-qualifies applicants. |
@@ -36,6 +37,6 @@ prompts I retype. The sites above were built with Claude and Lovable; the
 narrative structure, the scene copy and the decisions about what to lead with
 were mine.
 
-I also build the small tools that remove my own admin — a Mac meeting recorder
-that pairs with a Notion importer and a Claude skill that writes the summary, so
-meeting notes file themselves.
+I also build the small tools that remove my own admin, which is where
+`meeting-notes-to-notion` came from: I was writing up the same meetings every
+week, so now they file themselves.
