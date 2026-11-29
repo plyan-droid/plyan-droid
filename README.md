@@ -12,7 +12,7 @@ I led positioning and content for an AI developer platform and its agent product
 
 ## Things I’ve built
 
-I’ve prototyped a VIP booking flow, a dashboard for a WhatsApp AI agent, and an image generation tool. I build prototypes so clients can try the flow early and tell us what needs to change.
+I’ve prototyped a [VIP booking flow](https://airshow-vip-booking.lovable.app), a dashboard for a WhatsApp AI agent, and an image generation tool. I build prototypes so clients can try the flow early and tell us what needs to change.
 
 ## Where to find the work
 
