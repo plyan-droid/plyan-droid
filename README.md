@@ -1,0 +1,39 @@
+## lyn.ngan
+
+Developer relations and community programs. I design the programs, then I build
+the tools that run them.
+
+I spent 2024 designing and running the Morpheus Labs Developer Ambassador
+Program. Before writing a line of it I benchmarked Google Developer Experts,
+Auth0 Ambassadors and AWS Community Builders across fourteen dimensions, then
+built three tiers on what the benchmark said rather than on taste: recognition
+and product access as the currency, cash as the accelerant. Open signup funnel,
+~46 ambassadors screened by technical depth, weekly proof-of-work submissions.
+
+Then the program told me where I was wrong, and I revised it twice. The mandatory
+token-in-your-handle requirement came out — it read as shilling and was
+suppressing exactly the credible developers I wanted. The entry tier widened from
+developers to anyone interested, because gating the top of the funnel starved the
+whole thing.
+
+The program was cut for budget. The tier and reward mechanics outlived the
+funding, which is the part I trust most.
+
+### What's here
+
+| Repo | What it is |
+|---|---|
+| [gtinfrastructure-odyssey](https://github.com/plyan-droid/gtinfrastructure-odyssey) | A scroll-driven microsite explaining StackOps in the Singapore Government Tech Stack. 26 cinematic scenes, built for a conference booth with an unattended presentation mode. |
+| [quicksales-landing](https://github.com/plyan-droid/quicksales-landing) | Marketing site for Quicksales.ai — self-learning AI for sales and customer service. Landing, customer stories and a partner funnel that pre-qualifies applicants. |
+| [faest](https://github.com/plyan-droid/faest) | Marketing site for Faest. Leads with one worked incident end to end, with a single human decision in the chain, instead of a feature grid. |
+
+### How I work
+
+Marketing work is repeatable work, so I write it down as skills rather than
+prompts I retype. The sites above were built with Claude and Lovable; the
+narrative structure, the scene copy and the decisions about what to lead with
+were mine.
+
+I also build the small tools that remove my own admin — a Mac meeting recorder
+that pairs with a Notion importer and a Claude skill that writes the summary, so
+meeting notes file themselves.
